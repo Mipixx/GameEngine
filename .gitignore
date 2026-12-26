@@ -44,4 +44,7 @@ build/
 # System files
 .DS_Store
 Thumbs.db
+
+# Rust build artifacts
+rust/target/
 ```
